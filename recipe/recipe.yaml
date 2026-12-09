@@ -16,7 +16,7 @@ source:
   #- patches/0001-Remove-werror-from-compile-flags.patch
 
 build:
-  number: 0
+  number: 1
   skip: (not osx) or match(python, ">=2,<3") or python_impl == 'pypy' or (arm64 and match(python, "<3.9"))
   script:
     # force pyobjc to use conda-forge's chosen SDK
